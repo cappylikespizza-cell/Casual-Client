@@ -1,0 +1,9 @@
+{
+	"key.category.casual-client.casual": "Casual Client",
+	"key.casual-client.hub": "Open Casual Hub",
+	"key.casual-client.fullbright": "Toggle Fullbright",
+	"key.casual-client.quick_waypoint": "Quick Add Waypoint",
+	"key.casual-client.waypoints": "Open Waypoints Manager",
+	"key.casual-client.block_counts": "Toggle Block Counts HUD",
+	"key.casual-client.locator_bar": "Toggle Locator Bar"
+}
